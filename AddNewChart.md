@@ -2,7 +2,8 @@
 Adds a new chart that is empty (no series) and type not defined. These are added later by the coder in their calling routine.
 
 Example code to use:
-`Dim MyChart As Chart
+`
+Dim MyChart As Chart
 Set MyChart = AddNewChart("MyDataChart")
 With MyChart
 	.ChartType = xlXYScatter
